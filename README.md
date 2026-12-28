@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://leviath.atabook.org/">
+<a href="https://levi4th.atabook.org/">
   <img src="https://img.shields.io/badge/ATABOOK-000000?style=for-the-badge&logo=bookstack&logoColor=white">
 </a>
 <a href="https://discord.com/users/1526911175109902427">
