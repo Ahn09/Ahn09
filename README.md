@@ -7,11 +7,12 @@
 </a>
 </p>
 
+<br>
 <p align="center">
   <img src="./bannerimage1.png" width="70%" alt="Main Illustration">
 </p>
 
 <br>
 <p align="center">
-  <img src="./imageicon.png" width="30%" alt="Main Illustration">
+  <img src="./imageicon.png" width="15%" alt="Main Illustration">
 </p>
