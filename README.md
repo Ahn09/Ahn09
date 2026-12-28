@@ -12,7 +12,6 @@
 </a>
 </p>
 
-<br>
 <p align="center">
   <img src="./bannerimage1.png" width="70%" alt="Main Illustration">
 </p>
