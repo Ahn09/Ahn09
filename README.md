@@ -13,10 +13,9 @@
 </p>
 
 <p align="center">
-  <img src="./bannerimage1.png" width="70%" alt="Main Illustration">
+  <img src="./bannerimage1.png" width="75%" alt="Main Illustration">
 </p>
 
-<br>
 <p align="center">
   <img src="./imageicon.png" width="20%" alt="Main Illustration">
 </p>
