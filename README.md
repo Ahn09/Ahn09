@@ -10,6 +10,9 @@
 <a href="https://discord.com/users/1526911175109902427">
   <img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white">
 </a>
+<a href="https://x.com/someone_xxjs">
+  <img src="https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter">
+</a>
 </p>
 
 <p align="center">
